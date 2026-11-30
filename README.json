@@ -273,7 +273,7 @@
                 "open_issues": 5,
                 "owner": "DAGroup-PKU",
                 "repo": "HumanNet",
-                "stars": 374,
+                "stars": 375,
                 "topics": []
               },
               "first_seen": "2026-10-08T00:25:07.034Z"
@@ -343,7 +343,7 @@
                 "open_issues": 5,
                 "owner": "DAGroup-PKU",
                 "repo": "HumanNet",
-                "stars": 374,
+                "stars": 375,
                 "topics": []
               },
               "first_seen": "2026-10-08T00:25:07.034Z"
@@ -824,7 +824,7 @@
                 "open_issues": 0,
                 "owner": "Oliiveralien",
                 "repo": "VideoMemBench",
-                "stars": 5,
+                "stars": 6,
                 "topics": []
               },
               "first_seen": "2026-11-23T01:08:23.828Z"
@@ -1252,6 +1252,27 @@
             },
             {
               "node_type": "item",
+              "title": "VideoMemBench (2026) — Multi-turn dialogues contain 1,387 turns that depend on earlier visual episodes or earlier answers, with necessity and non-leakage checks. Released videos, dialogue annotations, and evaluation code support testing cross-turn memory; this is a general-video resource, not ego-only.",
+              "description": "Oliiveralien/VideoMemBench",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "VideoMemBench: How Well Do MLLMs Remember in Video Conversations? Evaluation tools with fixed visual input, sequential self-rollout, and dependency-aware metrics.",
+                "homepage": "https://videomembench.github.io",
+                "id": 1423953956,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-11-03T06:22:27Z",
+                "open_issues": 0,
+                "owner": "Oliiveralien",
+                "repo": "VideoMemBench",
+                "stars": 6,
+                "topics": []
+              },
+              "first_seen": "2026-11-23T01:08:23.828Z"
+            },
+            {
+              "node_type": "item",
               "title": "TempCloze (2026) — Missing-middle video selection with semantic, temporal-alignment, and progression distractors. Primarily long-take and egocentric footage from seven sources; includes third-person material. Public metadata and evaluation code are available; source recordings are obtained separately.",
               "description": "CedricPei/Temporal-Cloze",
               "children": [],
@@ -1291,27 +1312,6 @@
                 "topics": []
               },
               "first_seen": "2026-10-08T00:25:07.034Z"
-            },
-            {
-              "node_type": "item",
-              "title": "VideoMemBench (2026) — Multi-turn dialogues contain 1,387 turns that depend on earlier visual episodes or earlier answers, with necessity and non-leakage checks. Released videos, dialogue annotations, and evaluation code support testing cross-turn memory; this is a general-video resource, not ego-only.",
-              "description": "Oliiveralien/VideoMemBench",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "VideoMemBench: How Well Do MLLMs Remember in Video Conversations? Evaluation tools with fixed visual input, sequential self-rollout, and dependency-aware metrics.",
-                "homepage": "https://videomembench.github.io",
-                "id": 1423953956,
-                "language": "Python",
-                "license": "NOASSERTION",
-                "last_commit": "2026-11-03T06:22:27Z",
-                "open_issues": 0,
-                "owner": "Oliiveralien",
-                "repo": "VideoMemBench",
-                "stars": 5,
-                "topics": []
-              },
-              "first_seen": "2026-11-23T01:08:23.828Z"
             },
             {
               "node_type": "item",
@@ -1483,7 +1483,7 @@
                 "open_issues": 0,
                 "owner": "Oliiveralien",
                 "repo": "VideoMemBench",
-                "stars": 5,
+                "stars": 6,
                 "topics": []
               },
               "first_seen": "2026-11-23T01:08:23.828Z"
@@ -3456,7 +3456,7 @@
                 "language": null,
                 "license": "NOASSERTION",
                 "last_commit": "2024-11-25T03:12:14Z",
-                "open_issues": 8,
+                "open_issues": 9,
                 "owner": "Fujiry0",
                 "repo": "EgoSurgery",
                 "stars": 29,
@@ -3750,7 +3750,7 @@
                 "language": null,
                 "license": "NOASSERTION",
                 "last_commit": "2024-11-25T03:12:14Z",
-                "open_issues": 8,
+                "open_issues": 9,
                 "owner": "Fujiry0",
                 "repo": "EgoSurgery",
                 "stars": 29,
@@ -4295,7 +4295,7 @@
                 "open_issues": 9,
                 "owner": "apple-aiml-research",
                 "repo": "ml-egodex",
-                "stars": 419,
+                "stars": 420,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:30:06.161Z"
@@ -4442,7 +4442,7 @@
                 "open_issues": 4,
                 "owner": "Bottle101",
                 "repo": "ForceBand",
-                "stars": 97,
+                "stars": 98,
                 "topics": []
               },
               "first_seen": "2026-10-08T00:25:07.034Z"
@@ -4701,7 +4701,7 @@
                 "open_issues": 9,
                 "owner": "apple-aiml-research",
                 "repo": "ml-egodex",
-                "stars": 419,
+                "stars": 420,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:30:06.161Z"
@@ -4777,6 +4777,27 @@
             },
             {
               "node_type": "item",
+              "title": "ForceBand (2026) — 10 h multimodal corpus with egocentric video, wrist sEMG, IMU, and fingertip force for forceful manipulation. Code, a pretrained checkpoint, held-out validation chunks, and a calibration/demo subset are public; the full pretraining dataset remains under preparation.",
+              "description": "Bottle101/ForceBand",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1281021141,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-10-28T21:23:29Z",
+                "open_issues": 4,
+                "owner": "Bottle101",
+                "repo": "ForceBand",
+                "stars": 98,
+                "topics": []
+              },
+              "first_seen": "2026-10-08T00:25:07.034Z"
+            },
+            {
+              "node_type": "item",
               "title": "EgoSteer / EgoSmith Data (2026) — The human release provides hand/camera annotations and language for 1,544,579 episodes from eight source datasets, with source video obtained separately. Its companion RealWorld release contains 54,454 teleoperated episodes across 193 tasks with robot head/chest RGB-D. Source-specific human-data licenses and Apache 2.0 robot-data terms apply.",
               "description": "egosteer/egosmith",
               "children": [],
@@ -4798,27 +4819,6 @@
             },
             {
               "node_type": "item",
-              "title": "ForceBand (2026) — 10 h multimodal corpus with egocentric video, wrist sEMG, IMU, and fingertip force for forceful manipulation. Code, a pretrained checkpoint, held-out validation chunks, and a calibration/demo subset are public; the full pretraining dataset remains under preparation.",
-              "description": "Bottle101/ForceBand",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 1281021141,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-10-28T21:23:29Z",
-                "open_issues": 4,
-                "owner": "Bottle101",
-                "repo": "ForceBand",
-                "stars": 97,
-                "topics": []
-              },
-              "first_seen": "2026-10-08T00:25:07.034Z"
-            },
-            {
-              "node_type": "item",
               "title": "EgoTouch (2026) — 1,891 bimanual hand-object interaction episodes across 208 manipulation tasks with synchronized egocentric and wrist RGB video, 3D hand pose, and dense tactile pressure maps.",
               "description": "Jianyi2004/TouchAnything",
               "children": [],
@@ -4833,7 +4833,7 @@
                 "open_issues": 6,
                 "owner": "Jianyi2004",
                 "repo": "TouchAnything",
-                "stars": 90,
+                "stars": 91,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:30:06.161Z"
@@ -5883,7 +5883,7 @@
                 "id": 931195201,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T04:34:00Z",
+                "last_commit": "2026-11-30T01:46:36Z",
                 "open_issues": 306,
                 "owner": "GaTech-RL2",
                 "repo": "EgoVerse",
@@ -7488,7 +7488,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T01:40:24.413Z",
+    "last_updated": "2026-11-30T02:13:25.620Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎥 [Awesome] Egocentric / First-Person Video Datasets 📚 Papers, Benchmarks & Resources for Ego Vision",
