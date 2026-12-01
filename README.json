@@ -65,11 +65,11 @@
                 "id": 1460998936,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T10:33:03Z",
+                "last_commit": "2026-11-30T10:59:57Z",
                 "open_issues": 0,
                 "owner": "FlagOpen",
                 "repo": "HumanCOIN",
-                "stars": 8,
+                "stars": 11,
                 "topics": [
                   "dataset",
                   "egocentric",
@@ -270,7 +270,7 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-11-20T19:19:36Z",
-                "open_issues": 5,
+                "open_issues": 3,
                 "owner": "DAGroup-PKU",
                 "repo": "HumanNet",
                 "stars": 375,
@@ -340,7 +340,7 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-11-20T19:19:36Z",
-                "open_issues": 5,
+                "open_issues": 3,
                 "owner": "DAGroup-PKU",
                 "repo": "HumanNet",
                 "stars": 375,
@@ -550,6 +550,31 @@
             },
             {
               "node_type": "item",
+              "title": "HumanCOIN (2026) — Three tiers pair egocentric manipulation with visual attention, bilateral sEMG, and EEG; gaze is inferred in the broad capture tiers and measured in the controlled setting. The paper reports 12,500 h, while the public catalogue snapshot lists 9,459 episodes / 463.82 h. Independent sensor clocks and calibration are provided through the reader and data manager.",
+              "description": "FlagOpen/HumanCOIN",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "HumanCOIN: A 12,500-Hour Dataset for Human Intent in Egocentric Manipulation",
+                "homepage": "https://flagopen.github.io/HumanCOIN",
+                "id": 1460998936,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-30T10:59:57Z",
+                "open_issues": 0,
+                "owner": "FlagOpen",
+                "repo": "HumanCOIN",
+                "stars": 11,
+                "topics": [
+                  "dataset",
+                  "egocentric",
+                  "robotics"
+                ]
+              },
+              "first_seen": "2026-11-23T01:08:23.828Z"
+            },
+            {
+              "node_type": "item",
               "title": "Ego2Act (2026) — Real-world egocentric manipulation benchmark conditioned on an initial scene and a high-level goal, spanning object clutter and multi-step task complexity. Ego2ActJudge evaluates task completion and physical plausibility without reference videos.",
               "description": "ego2act/ego2act",
               "children": [],
@@ -568,31 +593,6 @@
                 "topics": []
               },
               "first_seen": "2026-10-08T00:25:07.034Z"
-            },
-            {
-              "node_type": "item",
-              "title": "HumanCOIN (2026) — Three tiers pair egocentric manipulation with visual attention, bilateral sEMG, and EEG; gaze is inferred in the broad capture tiers and measured in the controlled setting. The paper reports 12,500 h, while the public catalogue snapshot lists 9,459 episodes / 463.82 h. Independent sensor clocks and calibration are provided through the reader and data manager.",
-              "description": "FlagOpen/HumanCOIN",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "HumanCOIN: A 12,500-Hour Dataset for Human Intent in Egocentric Manipulation",
-                "homepage": "https://flagopen.github.io/HumanCOIN",
-                "id": 1460998936,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-25T10:33:03Z",
-                "open_issues": 0,
-                "owner": "FlagOpen",
-                "repo": "HumanCOIN",
-                "stars": 8,
-                "topics": [
-                  "dataset",
-                  "egocentric",
-                  "robotics"
-                ]
-              },
-              "first_seen": "2026-11-23T01:08:23.828Z"
             },
             {
               "node_type": "item",
@@ -702,7 +702,7 @@
                 "id": 1399689400,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-11-05T09:02:29Z",
+                "last_commit": "2026-11-30T06:28:12Z",
                 "open_issues": 2,
                 "owner": "cvlab-kaist",
                 "repo": "ME-World",
@@ -1041,7 +1041,7 @@
                 "open_issues": 13,
                 "owner": "EvolvingLMMs-Lab",
                 "repo": "EgoLife",
-                "stars": 482,
+                "stars": 481,
                 "topics": [
                   "egocentric-vision",
                   "omnimodal",
@@ -1119,7 +1119,7 @@
                 "open_issues": 1,
                 "owner": "SitongGong",
                 "repo": "EgoMemo",
-                "stars": 22,
+                "stars": 23,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:30:06.161Z"
@@ -1182,7 +1182,7 @@
                 "open_issues": 1,
                 "owner": "KangsanKim07",
                 "repo": "MA-EgoQA",
-                "stars": 14,
+                "stars": 13,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:30:06.161Z"
@@ -1753,7 +1753,7 @@
                 "open_issues": 0,
                 "owner": "Harvard-AI-and-Robotics-Lab",
                 "repo": "VISTA",
-                "stars": 2,
+                "stars": 3,
                 "topics": []
               },
               "first_seen": "2026-11-23T01:08:23.828Z"
@@ -1908,7 +1908,7 @@
                 "open_issues": 5,
                 "owner": "google-deepmind",
                 "repo": "neptune",
-                "stars": 101,
+                "stars": 102,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:30:06.161Z"
@@ -2130,7 +2130,7 @@
                 "open_issues": 5,
                 "owner": "google-deepmind",
                 "repo": "neptune",
-                "stars": 101,
+                "stars": 102,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:30:06.161Z"
@@ -2193,7 +2193,7 @@
                 "open_issues": 0,
                 "owner": "Yui010206",
                 "repo": "Ego2Web",
-                "stars": 30,
+                "stars": 28,
                 "topics": [
                   "video",
                   "videounderstanding",
@@ -2468,6 +2468,27 @@
             },
             {
               "node_type": "item",
+              "title": "VISTA (2026) — Project Aria recordings with 1,063 scene descriptions, 1,191 QA pairs, and 2,067 goal–instruction pairs for blind and low-vision assistance. Public train/validation/test splits contain 497/50/450 clips, with synchronized visual, audio, inertial, gaze, and trajectory resources.",
+              "description": "Harvard-AI-and-Robotics-Lab/VISTA",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1419658656,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-15T06:33:35Z",
+                "open_issues": 0,
+                "owner": "Harvard-AI-and-Robotics-Lab",
+                "repo": "VISTA",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2026-11-23T01:08:23.828Z"
+            },
+            {
+              "node_type": "item",
               "title": "EgoSAT (2026) — 1,997 Ego4D videos (165 h) with ~4.8K QA pairs for streaming egocentric interaction understanding, covering retrospective, present, and prospective reasoning under partial observability.",
               "description": "leiyj23/EgoSAT",
               "children": [],
@@ -2507,27 +2528,6 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T04:30:06.161Z"
-            },
-            {
-              "node_type": "item",
-              "title": "VISTA (2026) — Project Aria recordings with 1,063 scene descriptions, 1,191 QA pairs, and 2,067 goal–instruction pairs for blind and low-vision assistance. Public train/validation/test splits contain 497/50/450 clips, with synchronized visual, audio, inertial, gaze, and trajectory resources.",
-              "description": "Harvard-AI-and-Robotics-Lab/VISTA",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 1419658656,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2026-11-15T06:33:35Z",
-                "open_issues": 0,
-                "owner": "Harvard-AI-and-Robotics-Lab",
-                "repo": "VISTA",
-                "stars": 2,
-                "topics": []
-              },
-              "first_seen": "2026-11-23T01:08:23.828Z"
             },
             {
               "node_type": "item",
@@ -2837,7 +2837,7 @@
                 "open_issues": 0,
                 "owner": "Harvard-AI-and-Robotics-Lab",
                 "repo": "VISTA",
-                "stars": 2,
+                "stars": 3,
                 "topics": []
               },
               "first_seen": "2026-11-23T01:08:23.828Z"
@@ -3013,7 +3013,7 @@
                 "open_issues": 5,
                 "owner": "google-deepmind",
                 "repo": "neptune",
-                "stars": 101,
+                "stars": 102,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:30:06.161Z"
@@ -3623,7 +3623,7 @@
                 "open_issues": 2,
                 "owner": "epic-kitchens",
                 "repo": "epic-kitchens-100-annotations",
-                "stars": 176,
+                "stars": 177,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:30:06.161Z"
@@ -4526,7 +4526,7 @@
                 "open_issues": 0,
                 "owner": "zhenqis123",
                 "repo": "EgoEMG",
-                "stars": 61,
+                "stars": 62,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:30:06.161Z"
@@ -4896,7 +4896,7 @@
                 "open_issues": 0,
                 "owner": "zhenqis123",
                 "repo": "EgoEMG",
-                "stars": 61,
+                "stars": 62,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:30:06.161Z"
@@ -4917,7 +4917,7 @@
                 "open_issues": 1,
                 "owner": "Sid2697",
                 "repo": "HOPformer",
-                "stars": 51,
+                "stars": 52,
                 "topics": [
                   "3d",
                   "arctic",
@@ -5610,7 +5610,7 @@
                 "open_issues": 0,
                 "owner": "zhenqis123",
                 "repo": "EgoEMG",
-                "stars": 61,
+                "stars": 62,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:30:06.161Z"
@@ -5770,7 +5770,7 @@
                 "open_issues": 0,
                 "owner": "LambdaHumanoid",
                 "repo": "openlambda",
-                "stars": 173,
+                "stars": 175,
                 "topics": [
                   "humanoid",
                   "manipulation",
@@ -5838,7 +5838,7 @@
                 "open_issues": 2,
                 "owner": "TimSchoonbeek",
                 "repo": "IndustReal",
-                "stars": 36,
+                "stars": 37,
                 "topics": []
               },
               "first_seen": "2026-10-08T00:25:07.034Z"
@@ -5883,11 +5883,11 @@
                 "id": 931195201,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T01:46:36Z",
+                "last_commit": "2026-11-30T03:02:08Z",
                 "open_issues": 306,
                 "owner": "GaTech-RL2",
                 "repo": "EgoVerse",
-                "stars": 587,
+                "stars": 588,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:30:06.161Z"
@@ -5908,7 +5908,7 @@
                 "open_issues": 0,
                 "owner": "LambdaHumanoid",
                 "repo": "openlambda",
-                "stars": 173,
+                "stars": 175,
                 "topics": [
                   "humanoid",
                   "manipulation",
@@ -5976,7 +5976,7 @@
                 "open_issues": 2,
                 "owner": "TimSchoonbeek",
                 "repo": "IndustReal",
-                "stars": 36,
+                "stars": 37,
                 "topics": []
               },
               "first_seen": "2026-10-08T00:25:07.034Z"
@@ -6151,7 +6151,7 @@
                 "open_issues": 0,
                 "owner": "LambdaHumanoid",
                 "repo": "openlambda",
-                "stars": 173,
+                "stars": 175,
                 "topics": [
                   "humanoid",
                   "manipulation",
@@ -7239,7 +7239,7 @@
             "id": 1357525278,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-23T20:49:50Z",
+            "last_commit": "2026-12-01T08:55:52Z",
             "open_issues": 0,
             "owner": "caiotheodoro",
             "repo": "vernier",
@@ -7488,7 +7488,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:13:25.620Z",
+    "last_updated": "2026-12-01T09:35:42.722Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎥 [Awesome] Egocentric / First-Person Video Datasets 📚 Papers, Benchmarks & Resources for Ego Vision",
@@ -7500,7 +7500,7 @@
       "open_issues": 4,
       "owner": "player0718",
       "repo": "awesome-ego-video-datasets",
-      "stars": 241,
+      "stars": 242,
       "topics": [
         "awesome-list",
         "computer-vision",
